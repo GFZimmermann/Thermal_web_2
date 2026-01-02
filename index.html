@@ -1,0 +1,28 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Thermal Viewer v2</title>
+  <script src="https://cdn.plot.ly/plotly-2.27.0.min.js"></script>
+  <script type="module" src="src/main.js"></script>
+</head>
+<body>
+<h2>Thermal Viewer v2</h2>
+
+<input type="file" id="dataFile">
+<button id="toggleMap">Heatmap / Contour</button>
+<button id="cycleColors">Cycle Colors</button>
+<button id="toggleROI">Toggle ROIs</button>
+<button id="exportJSON">Export JSON</button>
+<button id="exportCSV">Export CSV</button>
+
+<br><br>
+Alarm L1 <input id="a1" type="number" value="20">
+Alarm L2 <input id="a2" type="number" value="40">
+Hysteresis <input id="hys" type="number" value="2">
+
+<div id="stats"></div>
+<div id="plot" style="width:900px;height:600px;"></div>
+</body>
+</html>
